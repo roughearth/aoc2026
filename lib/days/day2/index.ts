@@ -39,7 +39,7 @@ export function part2() {
   let pos = 0;
 
   const prog = src.split("").toSorted((a, b) => (sortMap.get(b) ?? 0) - (sortMap.get(a) ?? 0));
-  console.log(prog)
+
   for (const c of prog) {
     pos = nextPosition(c, pos);
     console.log(`Current char: ${c}, Current position: ${pos}`);

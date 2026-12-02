@@ -6,8 +6,11 @@ import style from './nav.module.scss';
 
 
 const decemberDays = [
-  generateArray(7, i => `${i + 1}`),
-  generateArray(5, i => `${i + 8}`),
+  [
+    ...generateArray(1, () => ""),
+    ...generateArray(6, i => `${i + 1}`)
+  ],
+  generateArray(6, i => `${i + 7}`),
 ];
 
 const Nav: React.FC = () => {
