@@ -2,6 +2,8 @@
 
 React front end, scaffolded in NextJS (but an old version, since this isn't the first AoC I've done this way, and it works).
 
+I'm, not _avoiding_ AI, but I _am_ trying to limit its use to auto-complete and algorithm research (there are often "known" algorithms for these problems).
+
 
 ## Days
 
